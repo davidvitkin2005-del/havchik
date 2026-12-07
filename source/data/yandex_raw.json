@@ -159,7 +159,7 @@
    "https://avatars.mds.yandex.net/get-altay/4304228/2a000001796122b11059edba5453aebb2884/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 13018,
+  "ratingCount": 13025,
   "features": [
    "средний счёт: от 3000 ₽",
    "кофе с собой",
@@ -276,7 +276,7 @@
    "https://avatars.mds.yandex.net/get-altay/16866637/2a00000197f5e0d91a5564e3ca2b19d8e5b7/%s"
   ],
   "rating": 4.4,
-  "ratingCount": 2540,
+  "ratingCount": 2549,
   "features": [
    "цены: средние",
    "средний счёт: 150–300 ₽",
@@ -498,7 +498,7 @@
    "https://avatars.mds.yandex.net/get-altay/16914582/2a000001994d3281054833513a07bcc32867/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 490,
+  "ratingCount": 496,
   "features": [
    "средний счёт: 4200–4200 ₽",
    "доставка еды",
@@ -617,7 +617,7 @@
    "https://avatars.mds.yandex.net/get-altay/16457969/2a0000019c2493a32446aa95e299e4b8b54b/%s"
   ],
   "rating": 5,
-  "ratingCount": 397,
+  "ratingCount": 400,
   "features": [
    "доставка еды",
    "средний счёт: до 500 ₽",
@@ -714,7 +714,7 @@
    "https://avatars.mds.yandex.net/get-altay/19840634/2a0000019fa8265ccc87751e7cda99d59a19/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 885,
+  "ratingCount": 887,
   "features": [
    "средний счёт: 3500–4500 ₽",
    "доставка еды",
@@ -771,7 +771,7 @@
    }
   ],
   "booking": null,
-  "site": "https://ivankarest.ru/"
+  "site": "https://ivanka.rest/"
  },
  "kyomei": {
   "id": "234988610168",
@@ -832,7 +832,7 @@
    "https://avatars.mds.yandex.net/get-altay/13192844/2a00000190db6429aba6853be9ef8ac5ead1/%s"
   ],
   "rating": 5,
-  "ratingCount": 6199,
+  "ratingCount": 6226,
   "features": [
    "средний счёт: 500–1500 ₽",
    "доставка еды",
@@ -915,13 +915,21 @@
    37.611091,
    55.76753
   ],
-  "status": "temporary-closed",
+  "status": "open",
   "categories": [
    "Быстрое питание",
    "безалкогольный бар"
   ],
-  "hours": null,
-  "hoursText": null,
+  "hours": [
+   "12:00-20:00",
+   "12:00-20:00",
+   "12:00-20:00",
+   "12:00-20:00",
+   "12:00-20:00",
+   "12:00-20:00",
+   "12:00-20:00"
+  ],
+  "hoursText": "ежедневно, 12:00 PM–8:00 PM",
   "metro": [
    {
     "name": "Чеховская",
@@ -1044,7 +1052,7 @@
    "https://avatars.mds.yandex.net/get-altay/16609617/2a0000019b73f12b4c67e7c8c32c824836f4/%s"
   ],
   "rating": 5,
-  "ratingCount": 832,
+  "ratingCount": 840,
   "features": [
    "средний счёт: до 2500 ₽",
    "доставка еды",
@@ -1168,7 +1176,7 @@
    "https://avatars.mds.yandex.net/get-altay/16330083/2a000001982c8308bfa2428d21ef394b6f2f/%s"
   ],
   "rating": 5,
-  "ratingCount": 844,
+  "ratingCount": 851,
   "features": [
    "средний счёт: 1500–3000 ₽",
    "доставка еды",
@@ -1291,7 +1299,7 @@
    "https://avatars.mds.yandex.net/get-altay/965007/2a0000016288838b36c85cff1e08c3a8cec5/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 5442,
+  "ratingCount": 5444,
   "features": [
    "доставка еды",
    "средний счёт: от 1200 ₽",
@@ -1411,7 +1419,7 @@
    "https://avatars.mds.yandex.net/get-altay/18150755/2a0000019cb4a326d259d1656b4bc12a293b/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 2989,
+  "ratingCount": 2994,
   "features": [
    "средний счёт: 190–350 ₽",
    "кофе с собой",
@@ -1503,7 +1511,7 @@
    "https://avatars.mds.yandex.net/get-altay/12838938/2a0000019289eb53e2356940259fab768432/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 6300,
+  "ratingCount": 6311,
   "features": [
    "средний счёт: 2000–2500 ₽",
    "доставка еды",
@@ -1626,7 +1634,7 @@
    "https://avatars.mds.yandex.net/get-altay/15395175/2a000001986676fe3e5c6f397c99d827dda3/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 1121,
+  "ratingCount": 1126,
   "features": [
    "доставка еды",
    "цена бокала пива: 250–300 ₽",
@@ -1732,7 +1740,7 @@
    "https://avatars.mds.yandex.net/get-altay/11940760/2a0000018ec907e720187999676a4669919c/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 8939,
+  "ratingCount": 8941,
   "features": [
    "средний счёт: 3500–3500 ₽",
    "доставка еды",
@@ -1862,7 +1870,7 @@
    "https://avatars.mds.yandex.net/get-altay/16299341/2a0000019c4f209d5decaeb83dd5d8d1dce2/%s"
   ],
   "rating": 5,
-  "ratingCount": 1258,
+  "ratingCount": 1267,
   "features": [
    "доставка еды",
    "средний счёт: 280–600 ₽",
@@ -2080,7 +2088,7 @@
    "https://avatars.mds.yandex.net/get-altay/17754824/2a0000019d975e716d33339a93708bf9ad3a/%s"
   ],
   "rating": 5,
-  "ratingCount": 981,
+  "ratingCount": 1000,
   "features": [
    "доставка еды",
    "кофе с собой",
@@ -2201,7 +2209,7 @@
    "https://avatars.mds.yandex.net/get-altay/9663145/2a000001886dc700403764f20d3a5f716cac/%s"
   ],
   "rating": 5,
-  "ratingCount": 4279,
+  "ratingCount": 4285,
   "features": [
    "доставка еды",
    "цена бокала пива: 380–560 ₽",
@@ -2334,7 +2342,7 @@
    "https://avatars.mds.yandex.net/get-altay/16478002/2a0000019b2d2c7cf70b2340ec816c307b08/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 597,
+  "ratingCount": 600,
   "features": [
    "средний счёт: до 2500 ₽",
    "доставка еды",
@@ -2443,7 +2451,7 @@
    "https://avatars.mds.yandex.net/get-altay/18105464/2a0000019bb7ed106ca9f250d3bd0c92ca47/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 3241,
+  "ratingCount": 3246,
   "features": [
    "средний счёт: 1500–2000 ₽",
    "доставка еды",
@@ -2554,7 +2562,7 @@
    "https://avatars.mds.yandex.net/get-altay/754546/2a0000018bbfdab3240bbbf5f99ce4b48ccd/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 3804,
+  "ratingCount": 3807,
   "features": [
    "средний счёт: 3000–5000 ₽",
    "доставка еды",
@@ -2671,7 +2679,7 @@
    "https://avatars.mds.yandex.net/get-altay/14336229/2a000001976e4a52bd6adfcc01d9318cb871/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 10183,
+  "ratingCount": 10211,
   "features": [
    "средний счёт: 2199–2200 ₽",
    "доставка еды",
@@ -2795,7 +2803,7 @@
    "https://avatars.mds.yandex.net/get-altay/14264437/2a0000019136ecfbcb9d532c67c1057653a4/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 8284,
+  "ratingCount": 8341,
   "features": [
    "средний счёт: 2700–2700 ₽",
    "доставка еды",
@@ -2900,7 +2908,7 @@
    "https://avatars.mds.yandex.net/get-altay/7760835/2a000001838565c4ac789d0ee2f2d14d7237/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 471,
+  "ratingCount": 472,
   "features": [
    "цены: высокие",
    "еда навынос",
@@ -2962,13 +2970,13 @@
   "logo": "https://avatars.mds.yandex.net/get-altay/5298780/2a00000183d01b8caa049006225ce9c59159/%s",
   "phones": [
    {
-    "n": "+7 (495) 287-01-36",
-    "v": "+74952870136",
+    "n": "+7 (903) 614-15-13",
+    "v": "+79036141513",
     "i": null
    },
    {
-    "n": "+7 (903) 614-15-13",
-    "v": "+79036141513",
+    "n": "+7 (495) 787-44-33",
+    "v": "+74957874433,2000",
     "i": null
    }
   ],
@@ -3033,7 +3041,7 @@
    "https://avatars.mds.yandex.net/get-altay/16430504/2a00000199a8953eb5d5d76a8d457dcbf68d/%s"
   ],
   "rating": 5,
-  "ratingCount": 3117,
+  "ratingCount": 3120,
   "features": [
    "цены: средние",
    "доставка еды",
@@ -3135,7 +3143,7 @@
    "https://avatars.mds.yandex.net/get-altay/15682944/2a0000019995ecc0990492a3c0df56bec6f6/%s"
   ],
   "rating": 5,
-  "ratingCount": 551,
+  "ratingCount": 553,
   "features": [
    "доставка еды",
    "средний счёт: 300–500 ₽",
@@ -3235,7 +3243,7 @@
    "https://avatars.mds.yandex.net/get-altay/14097168/2a00000193d96f3dac1d2cfdb1453f1663b9/%s"
   ],
   "rating": 5,
-  "ratingCount": 424,
+  "ratingCount": 429,
   "features": [
    "доставка еды",
    "средний счёт: 300–700 ₽",
@@ -3356,7 +3364,7 @@
    "https://avatars.mds.yandex.net/get-altay/16480550/2a0000019b31be6c604bfb844d738f2f49da/%s"
   ],
   "rating": 5,
-  "ratingCount": 231,
+  "ratingCount": 233,
   "features": [
    "доставка еды",
    "кофе с собой",
@@ -3461,7 +3469,7 @@
    "https://avatars.mds.yandex.net/get-altay/9331640/2a000001881f92de8a1794a511de9ebac79f/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 1697,
+  "ratingCount": 1701,
   "features": [
    "средний счёт: 650–1200 ₽",
    "доставка еды",
@@ -3671,7 +3679,7 @@
    "https://avatars.mds.yandex.net/get-altay/16472720/2a0000019b526d0ab745b8bda82de8a65c43/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 908,
+  "ratingCount": 912,
   "features": [
    "средний счёт: от 2000 ₽",
    "еда навынос",
@@ -3763,7 +3771,7 @@
    "https://avatars.mds.yandex.net/get-altay/4120601/2a00000178945851332f7641a9d39e290b7c/%s"
   ],
   "rating": 5,
-  "ratingCount": 5983,
+  "ratingCount": 5996,
   "features": [
    "цены: средние",
    "доставка еды",
@@ -3897,7 +3905,7 @@
    "https://avatars.mds.yandex.net/get-altay/2006845/2a0000016ec6877418e54e60fa88369d5d4b/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 6507,
+  "ratingCount": 6518,
   "features": [
    "средний счёт: 3000–5000 ₽",
    "доставка еды",
@@ -3952,8 +3960,8 @@
   "logo": "https://avatars.mds.yandex.net/get-altay/2366463/2a000001738185d9abf22d3e08aae66604a0/%s",
   "phones": [
    {
-    "n": "+7 (939) 320-78-99",
-    "v": "+79393207899",
+    "n": "+7 (977) 125-51-77",
+    "v": "+79771255177",
     "i": null
    }
   ],
@@ -4037,7 +4045,7 @@
     "i": null
    }
   ],
-  "booking": null,
+  "booking": "https://yandex.ru/web-maps/webview?booking[permalink]=29858634500&booking[standalone]=true&mode=booking&source=partner-cta",
   "site": null
  },
  "iskendi": {
@@ -4055,15 +4063,15 @@
    "кафе"
   ],
   "hours": [
-   "12:00-23:00",
-   "11:30-22:00",
-   "11:30-22:00",
-   "11:30-22:00",
-   "11:30-22:00",
-   "11:30-23:00",
-   "12:00-23:00"
+   "11:00-23:00",
+   "10:00-22:00",
+   "10:00-22:00",
+   "10:00-22:00",
+   "10:00-22:00",
+   "11:00-23:00",
+   "11:00-23:00"
   ],
-  "hoursText": "пн-чт 11:30 AM–10:00 PM; пт 11:30 AM–11:00 PM; сб,вс 12:00 PM–11:00 PM",
+  "hoursText": "пн-чт 10:00 AM–10:00 PM; пт-вс 11:00 AM–11:00 PM",
   "metro": [
    {
     "name": "Менделеевская",
@@ -4098,7 +4106,7 @@
    "https://avatars.mds.yandex.net/get-altay/17843434/2a0000019d49f5f8acc2fb49263263488145/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 335,
+  "ratingCount": 338,
   "features": [
    "еда навынос",
    "Можно с собакой",
@@ -4194,7 +4202,7 @@
    "https://avatars.mds.yandex.net/get-altay/20879831/2a000001a0dda08f738e9c30e5877560c7db/%s"
   ],
   "rating": 4.3,
-  "ratingCount": 73,
+  "ratingCount": 74,
   "features": [
    "доставка еды",
    "средний счёт: 400–600 ₽",
@@ -4290,8 +4298,8 @@
    "https://avatars.mds.yandex.net/get-altay/6145759/2a0000018348418956e5b3a863470c0887aa/%s",
    "https://avatars.mds.yandex.net/get-altay/6928818/2a0000018348423763ebfcc77fcfbf5f4e99/%s"
   ],
-  "rating": 4.8,
-  "ratingCount": 1273,
+  "rating": 4.9,
+  "ratingCount": 1283,
   "features": [
    "средний счёт: 1500–2500 ₽",
    "цены: выше среднего",
@@ -4396,7 +4404,7 @@
    "https://avatars.mds.yandex.net/get-altay/18748915/2a0000019df35c5079a54a943b3bb327d378/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 2155,
+  "ratingCount": 2167,
   "features": [
    "средний счёт: от 5000 ₽",
    "доставка еды",
@@ -4788,7 +4796,7 @@
    "https://avatars.mds.yandex.net/get-altay/15352901/2a00000195d7281d5790d3daf2090f13a732/%s"
   ],
   "rating": 5,
-  "ratingCount": 1477,
+  "ratingCount": 1481,
   "features": [
    "кофе с собой",
    "доставка продуктов",
@@ -5070,7 +5078,7 @@
    "https://avatars.mds.yandex.net/get-altay/15042938/2a0000019ad5c753d9a2c3de931936b7255d/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 1696,
+  "ratingCount": 1699,
   "features": [
    "средний счёт: 750–2500 ₽",
    "кофе с собой",
@@ -5172,7 +5180,7 @@
    "https://avatars.mds.yandex.net/get-altay/19082209/2a0000019e2314ccac705163120b1c23c643/%s"
   ],
   "rating": 5,
-  "ratingCount": 1735,
+  "ratingCount": 1757,
   "features": [
    "средний счёт: 1500–1700 ₽",
    "кофе с собой",
@@ -5301,7 +5309,7 @@
    }
   ],
   "booking": null,
-  "site": null
+  "site": "https://crabandcaviar.com/"
  },
  "underdog": {
   "id": "181544007639",
@@ -5361,7 +5369,7 @@
    "https://avatars.mds.yandex.net/get-altay/2761244/2a000001736c12b564de307c04124e959bb1/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 3622,
+  "ratingCount": 3624,
   "features": [
    "доставка еды",
    "цены: средние",
@@ -5460,7 +5468,7 @@
    "https://avatars.mds.yandex.net/get-altay/3954938/2a000001763caef878e07704af1ca5d95179/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 2969,
+  "ratingCount": 2970,
   "features": [
    "средний счёт: 5000–10000 ₽",
    "доставка еды",
@@ -5591,7 +5599,7 @@
    "https://avatars.mds.yandex.net/get-altay/13220782/2a00000191b7cde1ab408de9336681b54bbe/%s"
   ],
   "rating": 5,
-  "ratingCount": 894,
+  "ratingCount": 896,
   "features": [
    "средний счёт: 1500–2500 ₽",
    "доставка еды",
@@ -5718,7 +5726,7 @@
    "https://avatars.mds.yandex.net/get-altay/20368588/2a000001a0672d9318dab4cfe1f225a8deb7/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 58,
+  "ratingCount": 59,
   "features": [
    "кофе с собой",
    "Можно с собакой",
@@ -5803,7 +5811,7 @@
    "https://avatars.mds.yandex.net/get-altay/15152716/2a000001978f6485683f92d4db1683f98824/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 6770,
+  "ratingCount": 6772,
   "features": [
    "средний счёт: 2000–3000 ₽",
    "доставка еды",
@@ -5998,7 +6006,7 @@
    "https://avatars.mds.yandex.net/get-altay/17788144/2a0000019c47ff61025f62f1a5af591ec8cf/%s"
   ],
   "rating": 5,
-  "ratingCount": 812,
+  "ratingCount": 813,
   "features": [
    "цены: средние",
    "доставка еды",
@@ -6120,8 +6128,8 @@
    "https://avatars.mds.yandex.net/get-altay/13789674/2a0000019dfe1040b847cc1a00ff5eb25b99/%s",
    "https://avatars.mds.yandex.net/get-altay/21166000/2a000001a0a4ddd8e6793b4dec628748ccc1/%s"
   ],
-  "rating": 4.9,
-  "ratingCount": 71,
+  "rating": 5,
+  "ratingCount": 72,
   "features": [
    "еда навынос",
    "Можно с собакой",
@@ -6171,7 +6179,7 @@
    }
   ],
   "booking": null,
-  "site": "https://hookahplace.ru/"
+  "site": "https://hp-ombra.ru/"
  },
  "bolokosino": {
   "id": "27342367318",
@@ -6231,7 +6239,7 @@
    "https://avatars.mds.yandex.net/get-altay/16404250/2a0000019b17204ea941f834e30793f1ee4c/%s"
   ],
   "rating": 5,
-  "ratingCount": 402,
+  "ratingCount": 406,
   "features": [
    "средний счёт: 600–1500 ₽",
    "кофе с собой",
@@ -6445,7 +6453,7 @@
    "https://avatars.mds.yandex.net/get-altay/14586367/2a0000019eb79438016f6c102bff6c5e07eb/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 70,
+  "ratingCount": 71,
   "features": [
    "доставка еды",
    "средний счёт: 300–300 ₽",
@@ -6538,7 +6546,7 @@
    "https://avatars.mds.yandex.net/get-altay/9704097/2a0000018b23f08bbf1525098a063930ace5/%s"
   ],
   "rating": 4.4,
-  "ratingCount": 7652,
+  "ratingCount": 7655,
   "features": [
    "доставка еды",
    "кофе с собой",
@@ -6646,7 +6654,7 @@
    "https://avatars.mds.yandex.net/get-altay/17863912/2a0000019c37f1f637d07c0019e88479f187/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 2630,
+  "ratingCount": 2635,
   "features": [
    "средний счёт: от 250 ₽",
    "кофе с собой",
@@ -6809,15 +6817,15 @@
    "Ресторан"
   ],
   "hours": [
+   "12:00-00:00",
+   "12:00-00:00",
+   "12:00-00:00",
+   "12:00-00:00",
+   "12:00-00:00",
    null,
-   "12:00-00:00",
-   "12:00-00:00",
-   "12:00-00:00",
-   "12:00-00:00",
-   "12:00-02:00",
    "12:00-02:00"
   ],
-  "hoursText": "пн-чт 12:00 PM–12:00 AM; пт,сб 12:00 PM–2:00 AM",
+  "hoursText": "пн-чт 12:00 PM–12:00 AM; сб 12:00 PM–2:00 AM; вс 12:00 PM–12:00 AM",
   "metro": [
    {
     "name": "Трубная",
@@ -6852,7 +6860,7 @@
    "https://avatars.mds.yandex.net/get-altay/13294935/2a00000193db230e9e9df14486caca6b33c5/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 2309,
+  "ratingCount": 2313,
   "features": [
    "средний счёт: 2500–3000 ₽",
    "доставка еды",
@@ -6972,7 +6980,7 @@
    "https://avatars.mds.yandex.net/get-altay/4234174/2a0000017b2cda92a735f02007a7633cf77e/%s"
   ],
   "rating": 5,
-  "ratingCount": 2792,
+  "ratingCount": 2795,
   "features": [
    "цена бокала пива: 500–550 ₽",
    "цены: выше среднего",
@@ -7097,7 +7105,7 @@
    "https://avatars.mds.yandex.net/get-altay/10878699/2a00000193f92ba17def6b78ab4f96fb0394/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 12013,
+  "ratingCount": 12018,
   "features": [
    "цена бокала пива: до 700 ₽",
    "еда навынос",
@@ -7218,7 +7226,7 @@
    "https://avatars.mds.yandex.net/get-altay/6514890/2a0000018b2c76a80d8a3e0c6a24e9c65b8c/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 6835,
+  "ratingCount": 6833,
   "features": [
    "цена бокала пива: 500–500 ₽",
    "цены: выше среднего",
@@ -7329,7 +7337,7 @@
    "https://avatars.mds.yandex.net/get-altay/13474366/2a00000191d31fcc83f7d7244e54d8925307/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 3930,
+  "ratingCount": 3931,
   "features": [
    "средний счёт: 3000–3000 ₽",
    "кофе с собой",
@@ -7548,7 +7556,7 @@
    "https://avatars.mds.yandex.net/get-altay/4663168/2a00000177948a36884c10c480d9b294404f/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 6481,
+  "ratingCount": 6485,
   "features": [
    "доставка еды",
    "цена бокала пива: 350–400 ₽",
@@ -7667,7 +7675,7 @@
    "https://avatars.mds.yandex.net/get-altay/14919466/2a000001973f54cb8d45a06dbb113f56175f/%s"
   ],
   "rating": 4.4,
-  "ratingCount": 800,
+  "ratingCount": 801,
   "features": [
    "Оплата картой",
    "дресс-код",
@@ -7730,10 +7738,10 @@
    "12:00-00:00",
    "12:00-00:00",
    "12:00-00:00",
-   "12:00-06:00",
-   "12:00-06:00"
+   "12:00-05:00",
+   "12:00-05:00"
   ],
-  "hoursText": "пн-чт 12:00 PM–12:00 AM; пт,сб 12:00 PM–6:00 AM; вс 12:00 PM–12:00 AM",
+  "hoursText": "пн-чт 12:00 PM–12:00 AM; пт,сб 12:00 PM–5:00 AM; вс 12:00 PM–12:00 AM",
   "metro": [
    {
     "name": "Речной вокзал",
@@ -7768,7 +7776,7 @@
    "https://avatars.mds.yandex.net/get-altay/18769949/2a0000019c8b74b2d777005d1338abad43eb/%s"
   ],
   "rating": 5,
-  "ratingCount": 206,
+  "ratingCount": 209,
   "features": [
    "доставка еды",
    "кофе с собой",
@@ -7819,8 +7827,8 @@
   "logo": "https://avatars.mds.yandex.net/get-altay/18785127/2a0000019c99bdc02cec9c78470d023645bf/%s",
   "phones": [
    {
-    "n": "+7 (965) 229-65-68",
-    "v": "+79652296568",
+    "n": "+7 (980) 099-01-25",
+    "v": "+79800990125",
     "i": null
    }
   ],
@@ -7884,7 +7892,7 @@
    "https://avatars.mds.yandex.net/get-altay/21012689/2a0000019ef5ad31bfeae5393b37fe01c349/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 4975,
+  "ratingCount": 4982,
   "features": [
    "средний счёт: от 3500 ₽",
    "доставка еды",
@@ -8007,7 +8015,7 @@
    "https://avatars.mds.yandex.net/get-altay/14392184/2a000001971913008c9c7b57886f362c77d0/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 2388,
+  "ratingCount": 2389,
   "features": [
    "Оплата картой",
    "фейс-контроль",
@@ -8129,7 +8137,7 @@
    "https://avatars.mds.yandex.net/get-altay/7691421/2a00000188aa3db5680e7a21753875b13a28/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 2839,
+  "ratingCount": 2840,
   "features": [
    "средний счёт: 2500–3000 ₽",
    "доставка еды",
@@ -8189,7 +8197,7 @@
     "i": null
    }
   ],
-  "booking": null,
+  "booking": "https://yandex.ru/web-maps/webview?booking[permalink]=121008180091&booking[standalone]=true&mode=booking&source=partner-cta",
   "site": "http://deepfriedfriends.ru/"
  },
  "lucky": {
@@ -8340,7 +8348,7 @@
    "https://avatars.mds.yandex.net/get-altay/492546/2a0000015ed0519478f89eb4266318763068/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 8734,
+  "ratingCount": 8743,
   "features": [
    "средний счёт: 3000–10000 ₽",
    "доставка еды",
@@ -8492,7 +8500,7 @@
    "https://avatars.mds.yandex.net/get-altay/15285331/2a0000019605f9b42a0c0da7e8c26d407ebd/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 692,
+  "ratingCount": 695,
   "features": [
    "доставка еды",
    "кофе с собой",
@@ -8597,7 +8605,7 @@
    "https://avatars.mds.yandex.net/get-altay/1545421/2a0000016b8c6839707851ad2cc9a81957f3/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 2636,
+  "ratingCount": 2637,
   "features": [
    "средний счёт: 1500–1500 ₽",
    "доставка еды",
@@ -8787,7 +8795,7 @@
    "https://avatars.mds.yandex.net/get-altay/17743308/2a0000019ec54fe64357196b10cddfcf22c3/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 2288,
+  "ratingCount": 2289,
   "features": [
    "средний счёт: 1500–5000 ₽",
    "доставка еды",
@@ -8878,7 +8886,7 @@
    "https://avatars.mds.yandex.net/get-altay/15416268/2a00000198d1846f7bbf061405590af70f33/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 2253,
+  "ratingCount": 2254,
   "features": [
    "цена бокала пива: 200–400 ₽",
    "цены: средние",
@@ -8952,7 +8960,7 @@
    "https://avatars.mds.yandex.net/get-altay/18108291/2a0000019c2a67dbeb8ad22a47f124b22e6d/%s"
   ],
   "rating": 5,
-  "ratingCount": 521,
+  "ratingCount": 537,
   "features": [
    "доставка еды",
    "кофе с собой",
@@ -9047,7 +9055,7 @@
    "https://avatars.mds.yandex.net/get-altay/14185024/2a00000195f52d10c0d7764d1d1b3fe34361/%s"
   ],
   "rating": 5,
-  "ratingCount": 413,
+  "ratingCount": 414,
   "features": [
    "доставка еды",
    "кофе с собой",
@@ -9141,7 +9149,7 @@
    "https://avatars.mds.yandex.net/get-altay/14337779/2a000001964a8e78f736371058e42bd9fc8b/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 2609,
+  "ratingCount": 2610,
   "features": [
    "цена бокала пива: 200–400 ₽",
    "цены: средние",
@@ -9228,7 +9236,7 @@
    "https://avatars.mds.yandex.net/get-altay/17673063/2a0000019f0f3f58921e15c3f3a10b7e50b2/%s"
   ],
   "rating": 4.5,
-  "ratingCount": 6301,
+  "ratingCount": 6310,
   "features": [
    "доставка еды",
    "кофе с собой",
