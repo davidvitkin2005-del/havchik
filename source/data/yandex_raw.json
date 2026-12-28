@@ -120,11 +120,11 @@
    "12:00-00:00",
    "12:00-00:00",
    "12:00-00:00",
-   "12:00-00:00",
-   "12:00-02:00",
+   "12:00-05:00",
+   "14:00-00:00",
    "12:00-02:00"
   ],
-  "hoursText": "пн-чт 12:00 PM–12:00 AM; пт,сб 12:00 PM–2:00 AM; вс 12:00 PM–12:00 AM",
+  "hoursText": "пн-ср 12:00 PM–12:00 AM; чт 12:00 PM–5:00 AM; пт 2:00 PM–12:00 AM; сб 12:00 PM–2:00 AM; вс 12:00 PM–12:00 AM",
   "metro": [
    {
     "name": "Москва-Сити",
@@ -159,7 +159,7 @@
    "https://avatars.mds.yandex.net/get-altay/4304228/2a000001796122b11059edba5453aebb2884/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 13051,
+  "ratingCount": 13062,
   "features": [
    "средний счёт: от 3000 ₽",
    "кофе с собой",
@@ -233,15 +233,15 @@
    "бар"
   ],
   "hours": [
+   null,
    "11:00-23:00",
    "11:00-23:00",
-   "11:00-23:00",
-   "11:00-23:00",
-   "11:00-23:00",
-   "11:00-00:00",
-   "11:00-00:00"
+   "11:00-15:00",
+   null,
+   null,
+   null
   ],
-  "hoursText": "пн-чт 11:00 AM–11:00 PM; пт,сб 11:00 AM–12:00 AM; вс 11:00 AM–11:00 PM",
+  "hoursText": "пн,вт 11:00 AM–11:00 PM; ср 11:00 AM–3:00 PM",
   "metro": [
    {
     "name": "Таганская",
@@ -276,7 +276,7 @@
    "https://avatars.mds.yandex.net/get-altay/16866637/2a00000197f5e0d91a5564e3ca2b19d8e5b7/%s"
   ],
   "rating": 4.4,
-  "ratingCount": 2559,
+  "ratingCount": 2562,
   "features": [
    "цены: средние",
    "средний счёт: 150–300 ₽",
@@ -336,15 +336,15 @@
    "бар"
   ],
   "hours": [
+   null,
    "12:00-00:00",
    "12:00-00:00",
    "12:00-00:00",
-   "12:00-00:00",
-   "12:00-00:00",
-   "12:00-03:00",
-   "12:00-03:00"
+   "18:00-06:00",
+   null,
+   null
   ],
-  "hoursText": "пн-чт 12:00 PM–12:00 AM; пт,сб 12:00 PM–3:00 AM; вс 12:00 PM–12:00 AM",
+  "hoursText": "пн-ср 12:00 PM–12:00 AM; чт 6:00 PM–6:00 AM",
   "metro": [
    {
     "name": "Лубянка",
@@ -379,7 +379,7 @@
    "https://avatars.mds.yandex.net/get-altay/10589039/2a0000018ba8aa1d90452b9b46d15071bdf2/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 797,
+  "ratingCount": 799,
   "features": [
    "еда навынос",
    "Можно с собакой",
@@ -498,7 +498,7 @@
    "https://avatars.mds.yandex.net/get-altay/16914582/2a000001994d3281054833513a07bcc32867/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 509,
+  "ratingCount": 516,
   "features": [
    "средний счёт: 4200–4200 ₽",
    "доставка еды",
@@ -671,15 +671,15 @@
    "бар"
   ],
   "hours": [
+   null,
    "12:00-00:00",
    "12:00-00:00",
    "12:00-00:00",
-   "12:00-00:00",
-   "12:00-00:00",
-   "12:00-02:00",
-   "12:00-02:00"
+   null,
+   null,
+   null
   ],
-  "hoursText": "пн-чт 12:00 PM–12:00 AM; пт,сб 12:00 PM–2:00 AM; вс 12:00 PM–12:00 AM",
+  "hoursText": "пн-ср 12:00 PM–12:00 AM",
   "metro": [
    {
     "name": "Москва-Сити",
@@ -714,7 +714,7 @@
    "https://avatars.mds.yandex.net/get-altay/19840634/2a0000019fa8265ccc87751e7cda99d59a19/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 893,
+  "ratingCount": 896,
   "features": [
    "средний счёт: 3500–4500 ₽",
    "доставка еды",
@@ -832,7 +832,7 @@
    "https://avatars.mds.yandex.net/get-altay/13192844/2a00000190db6429aba6853be9ef8ac5ead1/%s"
   ],
   "rating": 5,
-  "ratingCount": 6247,
+  "ratingCount": 6304,
   "features": [
    "средний счёт: 500–1500 ₽",
    "доставка еды",
@@ -964,7 +964,7 @@
    "https://avatars.mds.yandex.net/get-altay/20142926/2a000001a0c648bcdc1551130339a53f5fbf/%s"
   ],
   "rating": 4.2,
-  "ratingCount": 67,
+  "ratingCount": 0,
   "features": [
    "кофе с собой",
    "еда навынос",
@@ -1013,11 +1013,11 @@
    "12:00-00:00",
    "12:00-00:00",
    "12:00-00:00",
-   "12:00-00:00",
-   "12:00-02:00",
-   "12:00-02:00"
+   "12:00-18:00",
+   "14:00-01:00",
+   "12:00-01:00"
   ],
-  "hoursText": "пн-чт 12:00 PM–12:00 AM; пт,сб 12:00 PM–2:00 AM; вс 12:00 PM–12:00 AM",
+  "hoursText": "пн-ср 12:00 PM–12:00 AM; чт 12:00 PM–6:00 PM; пт 2:00 PM–1:00 AM; сб 12:00 PM–1:00 AM; вс 12:00 PM–12:00 AM",
   "metro": [
    {
     "name": "Кропоткинская",
@@ -1051,8 +1051,8 @@
    "https://avatars.mds.yandex.net/get-altay/17750410/2a0000019b73f12b3f32ce44cd2f246bfa80/%s",
    "https://avatars.mds.yandex.net/get-altay/16609617/2a0000019b73f12b4c67e7c8c32c824836f4/%s"
   ],
-  "rating": 4.9,
-  "ratingCount": 856,
+  "rating": 5,
+  "ratingCount": 870,
   "features": [
    "средний счёт: до 2500 ₽",
    "доставка еды",
@@ -1137,11 +1137,11 @@
    "12:00-00:00",
    "12:00-00:00",
    "12:00-00:00",
-   "12:00-00:00",
-   "12:00-00:00",
+   null,
+   null,
    "12:00-00:00"
   ],
-  "hoursText": "ежедневно, 12:00 PM–12:00 AM",
+  "hoursText": "пн,вт,ср,сб,вс 12:00 PM–12:00 AM",
   "metro": [
    {
     "name": "Краснопресненская",
@@ -1176,7 +1176,7 @@
    "https://avatars.mds.yandex.net/get-altay/16330083/2a000001982c8308bfa2428d21ef394b6f2f/%s"
   ],
   "rating": 5,
-  "ratingCount": 886,
+  "ratingCount": 918,
   "features": [
    "средний счёт: 1500–3000 ₽",
    "доставка еды",
@@ -1260,11 +1260,11 @@
    "10:00-00:00",
    "10:00-00:00",
    "10:00-00:00",
-   "10:00-00:00",
-   "10:00-00:00",
+   "10:00-19:00",
+   "14:00-00:00",
    "10:00-00:00"
   ],
-  "hoursText": "ежедневно, 10:00 AM–12:00 AM",
+  "hoursText": "пн-ср 10:00 AM–12:00 AM; чт 10:00 AM–7:00 PM; пт 2:00 PM–12:00 AM; сб,вс 10:00 AM–12:00 AM",
   "metro": [
    {
     "name": "Лубянка",
@@ -1299,7 +1299,7 @@
    "https://avatars.mds.yandex.net/get-altay/965007/2a0000016288838b36c85cff1e08c3a8cec5/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 5443,
+  "ratingCount": 5444,
   "features": [
    "доставка еды",
    "средний счёт: от 1200 ₽",
@@ -1419,7 +1419,7 @@
    "https://avatars.mds.yandex.net/get-altay/18150755/2a0000019cb4a326d259d1656b4bc12a293b/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 3001,
+  "ratingCount": 3017,
   "features": [
    "средний счёт: 190–350 ₽",
    "кофе с собой",
@@ -1472,11 +1472,11 @@
    "12:00-00:00",
    "12:00-00:00",
    "12:00-00:00",
-   "12:00-00:00",
-   "12:00-00:00",
+   "12:00-21:00",
+   "14:00-00:00",
    "12:00-00:00"
   ],
-  "hoursText": "ежедневно, 12:00 PM–12:00 AM",
+  "hoursText": "пн-ср 12:00 PM–12:00 AM; чт 12:00 PM–9:00 PM; пт 2:00 PM–12:00 AM; сб,вс 12:00 PM–12:00 AM",
   "metro": [
    {
     "name": "Смоленская",
@@ -1511,7 +1511,7 @@
    "https://avatars.mds.yandex.net/get-altay/12838938/2a0000019289eb53e2356940259fab768432/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 6323,
+  "ratingCount": 6339,
   "features": [
    "средний счёт: 2000–2500 ₽",
    "доставка еды",
@@ -1591,15 +1591,15 @@
    "кафе"
   ],
   "hours": [
+   null,
    "14:00-00:00",
+   null,
    "14:00-00:00",
-   "14:00-00:00",
-   "14:00-00:00",
-   "14:00-00:00",
-   "14:00-06:00",
-   "14:00-06:00"
+   null,
+   null,
+   null
   ],
-  "hoursText": "пн-чт 2:00 PM–12:00 AM; пт,сб 2:00 PM–6:00 AM; вс 2:00 PM–12:00 AM",
+  "hoursText": "пн,ср 2:00 PM–12:00 AM",
   "metro": [
    {
     "name": "Белорусская",
@@ -1633,8 +1633,8 @@
    "https://avatars.mds.yandex.net/get-altay/219656/2a00000185e92d4b7c228576465421d735bc/%s",
    "https://avatars.mds.yandex.net/get-altay/15395175/2a000001986676fe3e5c6f397c99d827dda3/%s"
   ],
-  "rating": 4.9,
-  "ratingCount": 1141,
+  "rating": 5,
+  "ratingCount": 1150,
   "features": [
    "доставка еды",
    "цена бокала пива: 250–300 ₽",
@@ -1740,7 +1740,7 @@
    "https://avatars.mds.yandex.net/get-altay/11940760/2a0000018ec907e720187999676a4669919c/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 8959,
+  "ratingCount": 8968,
   "features": [
    "средний счёт: 3500–3500 ₽",
    "доставка еды",
@@ -1870,7 +1870,7 @@
    "https://avatars.mds.yandex.net/get-altay/16299341/2a0000019c4f209d5decaeb83dd5d8d1dce2/%s"
   ],
   "rating": 5,
-  "ratingCount": 1281,
+  "ratingCount": 1288,
   "features": [
    "доставка еды",
    "средний счёт: 280–600 ₽",
@@ -1986,7 +1986,7 @@
    "https://avatars.mds.yandex.net/get-altay/20420873/2a0000019ea0ed9ae170f59bb581a001998d/%s"
   ],
   "rating": 5,
-  "ratingCount": 151,
+  "ratingCount": 152,
   "features": [
    "средний счёт: 650–2000 ₽",
    "еда навынос",
@@ -2049,11 +2049,11 @@
    "12:00-00:00",
    "12:00-00:00",
    "12:00-00:00",
-   "12:00-00:00",
-   "12:00-02:00",
+   "12:00-18:00",
+   null,
    "12:00-02:00"
   ],
-  "hoursText": "пн-чт 12:00 PM–12:00 AM; пт,сб 12:00 PM–2:00 AM; вс 12:00 PM–12:00 AM",
+  "hoursText": "пн-ср 12:00 PM–12:00 AM; чт 12:00 PM–6:00 PM; сб 12:00 PM–2:00 AM; вс 12:00 PM–12:00 AM",
   "metro": [
    {
     "name": "Пушкинская",
@@ -2088,7 +2088,7 @@
    "https://avatars.mds.yandex.net/get-altay/17754824/2a0000019d975e716d33339a93708bf9ad3a/%s"
   ],
   "rating": 5,
-  "ratingCount": 1024,
+  "ratingCount": 1031,
   "features": [
    "доставка еды",
    "кофе с собой",
@@ -2209,7 +2209,7 @@
    "https://avatars.mds.yandex.net/get-altay/9663145/2a000001886dc700403764f20d3a5f716cac/%s"
   ],
   "rating": 5,
-  "ratingCount": 4322,
+  "ratingCount": 4346,
   "features": [
    "доставка еды",
    "цена бокала пива: 380–560 ₽",
@@ -2342,7 +2342,7 @@
    "https://avatars.mds.yandex.net/get-altay/16478002/2a0000019b2d2c7cf70b2340ec816c307b08/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 604,
+  "ratingCount": 601,
   "features": [
    "средний счёт: до 2500 ₽",
    "доставка еды",
@@ -2408,15 +2408,15 @@
    "Ресторан"
   ],
   "hours": [
-   "07:00-05:00",
-   "07:00-05:00",
-   "07:00-05:00",
-   "07:00-05:00",
-   "07:00-05:00",
-   "07:00-05:00",
-   "07:00-05:00"
+   "10:00-05:00",
+   "10:00-05:00",
+   "10:00-05:00",
+   "10:00-05:00",
+   "10:00-05:00",
+   "10:00-05:00",
+   "10:00-05:00"
   ],
-  "hoursText": "ежедневно, 7:00 AM–5:00 AM",
+  "hoursText": "ежедневно, 10:00 AM–5:00 AM",
   "metro": [
    {
     "name": "Площадь Гагарина",
@@ -2451,7 +2451,7 @@
    "https://avatars.mds.yandex.net/get-altay/18105464/2a0000019bb7ed106ca9f250d3bd0c92ca47/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 3253,
+  "ratingCount": 3259,
   "features": [
    "средний счёт: 1500–2000 ₽",
    "доставка еды",
@@ -2562,7 +2562,7 @@
    "https://avatars.mds.yandex.net/get-altay/754546/2a0000018bbfdab3240bbbf5f99ce4b48ccd/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 3816,
+  "ratingCount": 3821,
   "features": [
    "средний счёт: 3000–5000 ₽",
    "доставка еды",
@@ -2640,11 +2640,11 @@
    "10:00-06:00",
    "10:00-06:00",
    "10:00-06:00",
-   "10:00-06:00",
-   "10:00-06:00",
+   "10:00-22:00",
+   "11:00-06:00",
    "10:00-06:00"
   ],
-  "hoursText": "ежедневно, 10:00 AM–6:00 AM",
+  "hoursText": "пн-ср 10:00 AM–6:00 AM; чт 10:00 AM–10:00 PM; пт 11:00 AM–6:00 AM; сб,вс 10:00 AM–6:00 AM",
   "metro": [
    {
     "name": "Смоленская",
@@ -2679,7 +2679,7 @@
    "https://avatars.mds.yandex.net/get-altay/14336229/2a000001976e4a52bd6adfcc01d9318cb871/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 10304,
+  "ratingCount": 10324,
   "features": [
    "средний счёт: 2199–2200 ₽",
    "доставка еды",
@@ -2803,7 +2803,7 @@
    "https://avatars.mds.yandex.net/get-altay/14264437/2a0000019136ecfbcb9d532c67c1057653a4/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 8470,
+  "ratingCount": 8537,
   "features": [
    "средний счёт: 2700–2700 ₽",
    "доставка еды",
@@ -2918,7 +2918,7 @@
    "https://avatars.mds.yandex.net/get-altay/7760835/2a000001838565c4ac789d0ee2f2d14d7237/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 474,
+  "ratingCount": 475,
   "features": [
    "цены: высокие",
    "еда навынос",
@@ -3011,12 +3011,12 @@
    "13:00-00:00",
    "13:00-00:00",
    "13:00-00:00",
-   "13:00-00:00",
-   "13:00-00:00",
-   "13:00-00:00",
+   "13:00-21:00",
+   null,
+   "15:00-00:00",
    "13:00-00:00"
   ],
-  "hoursText": "ежедневно, 1:00 PM–12:00 AM",
+  "hoursText": "пн,вт 1:00 PM–12:00 AM; ср 1:00 PM–9:00 PM; пт 3:00 PM–12:00 AM; сб,вс 1:00 PM–12:00 AM",
   "metro": [
    {
     "name": "Лубянка",
@@ -3051,7 +3051,7 @@
    "https://avatars.mds.yandex.net/get-altay/16430504/2a00000199a8953eb5d5d76a8d457dcbf68d/%s"
   ],
   "rating": 5,
-  "ratingCount": 3125,
+  "ratingCount": 3129,
   "features": [
    "цены: средние",
    "доставка еды",
@@ -3153,7 +3153,7 @@
    "https://avatars.mds.yandex.net/get-altay/15682944/2a0000019995ecc0990492a3c0df56bec6f6/%s"
   ],
   "rating": 5,
-  "ratingCount": 554,
+  "ratingCount": 555,
   "features": [
    "доставка еды",
    "средний счёт: 300–500 ₽",
@@ -3253,7 +3253,7 @@
    "https://avatars.mds.yandex.net/get-altay/14097168/2a00000193d96f3dac1d2cfdb1453f1663b9/%s"
   ],
   "rating": 5,
-  "ratingCount": 441,
+  "ratingCount": 445,
   "features": [
    "доставка еды",
    "средний счёт: 300–700 ₽",
@@ -3334,12 +3334,12 @@
    "00:00-00:00",
    "10:00-00:00",
    "10:00-00:00",
-   "10:00-00:00",
-   "10:00-00:00",
-   "10:00-00:00",
+   "10:00-18:00",
+   null,
+   null,
    "00:00-00:00"
   ],
-  "hoursText": "пн-пт 10:00 AM–12:00 AM; сб,вс круглосуточно",
+  "hoursText": "пн,вт 10:00 AM–12:00 AM; ср 10:00 AM–6:00 PM; сб,вс круглосуточно",
   "metro": [
    {
     "name": "Китай-город",
@@ -3374,7 +3374,7 @@
    "https://avatars.mds.yandex.net/get-altay/16480550/2a0000019b31be6c604bfb844d738f2f49da/%s"
   ],
   "rating": 5,
-  "ratingCount": 237,
+  "ratingCount": 239,
   "features": [
    "доставка еды",
    "кофе с собой",
@@ -3479,7 +3479,7 @@
    "https://avatars.mds.yandex.net/get-altay/9331640/2a000001881f92de8a1794a511de9ebac79f/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 1712,
+  "ratingCount": 1715,
   "features": [
    "средний счёт: 650–1200 ₽",
    "доставка еды",
@@ -3649,12 +3649,12 @@
    "12:00-00:00",
    "13:00-00:00",
    "13:00-00:00",
-   "13:00-00:00",
-   "13:00-00:00",
-   "13:00-00:00",
+   "15:00-00:00",
+   null,
+   "15:00-00:00",
    "12:00-00:00"
   ],
-  "hoursText": "пн-пт 1:00 PM–12:00 AM; сб,вс 12:00 PM–12:00 AM",
+  "hoursText": "пн,вт 1:00 PM–12:00 AM; ср,пт 3:00 PM–12:00 AM; сб,вс 12:00 PM–12:00 AM",
   "metro": [
    {
     "name": "Китай-город",
@@ -3689,7 +3689,7 @@
    "https://avatars.mds.yandex.net/get-altay/16472720/2a0000019b526d0ab745b8bda82de8a65c43/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 930,
+  "ratingCount": 938,
   "features": [
    "средний счёт: от 2000 ₽",
    "еда навынос",
@@ -3741,12 +3741,12 @@
    "12:00-06:00",
    "12:00-23:00",
    "12:00-03:00",
-   "12:00-06:00",
-   "12:00-06:00",
-   "12:00-06:00",
+   "12:00-20:00",
+   null,
+   null,
    "12:00-06:00"
   ],
-  "hoursText": "пн 12:00 PM–11:00 PM; вт 12:00 PM–3:00 AM; ср-вс 12:00 PM–6:00 AM",
+  "hoursText": "пн 12:00 PM–11:00 PM; вт 12:00 PM–3:00 AM; ср 12:00 PM–8:00 PM; сб,вс 12:00 PM–6:00 AM",
   "metro": [
    {
     "name": "Дмитровская",
@@ -3781,7 +3781,7 @@
    "https://avatars.mds.yandex.net/get-altay/4120601/2a00000178945851332f7641a9d39e290b7c/%s"
   ],
   "rating": 5,
-  "ratingCount": 6017,
+  "ratingCount": 6019,
   "features": [
    "цены: средние",
    "доставка еды",
@@ -3915,7 +3915,7 @@
    "https://avatars.mds.yandex.net/get-altay/2006845/2a0000016ec6877418e54e60fa88369d5d4b/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 6528,
+  "ratingCount": 6531,
   "features": [
    "средний счёт: 3000–5000 ₽",
    "доставка еды",
@@ -4056,7 +4056,7 @@
    }
   ],
   "booking": "https://yandex.ru/web-maps/webview?booking[permalink]=29858634500&booking[standalone]=true&mode=booking&source=partner-cta",
-  "site": null
+  "site": "https://temadzho.clients.site/"
  },
  "iskendi": {
   "id": "52119597703",
@@ -4077,11 +4077,11 @@
    "10:00-22:00",
    "10:00-22:00",
    "10:00-22:00",
-   "10:00-22:00",
-   "11:00-23:00",
+   null,
+   null,
    "11:00-23:00"
   ],
-  "hoursText": "пн-чт 10:00 AM–10:00 PM; пт-вс 11:00 AM–11:00 PM",
+  "hoursText": "пн-ср 10:00 AM–10:00 PM; сб,вс 11:00 AM–11:00 PM",
   "metro": [
    {
     "name": "Менделеевская",
@@ -4116,7 +4116,7 @@
    "https://avatars.mds.yandex.net/get-altay/17843434/2a0000019d49f5f8acc2fb49263263488145/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 342,
+  "ratingCount": 340,
   "features": [
    "еда навынос",
    "Можно с собакой",
@@ -4212,7 +4212,7 @@
    "https://avatars.mds.yandex.net/get-altay/20879831/2a000001a0dda08f738e9c30e5877560c7db/%s"
   ],
   "rating": 4.4,
-  "ratingCount": 77,
+  "ratingCount": 79,
   "features": [
    "доставка еды",
    "средний счёт: 400–600 ₽",
@@ -4309,7 +4309,7 @@
    "https://avatars.mds.yandex.net/get-altay/6928818/2a0000018348423763ebfcc77fcfbf5f4e99/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 1300,
+  "ratingCount": 1308,
   "features": [
    "средний счёт: 1500–2500 ₽",
    "цены: выше среднего",
@@ -4414,7 +4414,7 @@
    "https://avatars.mds.yandex.net/get-altay/18748915/2a0000019df35c5079a54a943b3bb327d378/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 2201,
+  "ratingCount": 2219,
   "features": [
    "средний счёт: от 5000 ₽",
    "доставка еды",
@@ -4504,10 +4504,10 @@
    "12:00-23:00",
    "12:00-23:00",
    "12:00-23:00",
-   null,
+   "12:00-00:00",
    "12:00-00:00"
   ],
-  "hoursText": "пн-чт 12:00 PM–11:00 PM; сб 12:00 PM–12:00 AM; вс 12:00 PM–11:00 PM",
+  "hoursText": "пн-чт 12:00 PM–11:00 PM; пт,сб 12:00 PM–12:00 AM; вс 12:00 PM–11:00 PM",
   "metro": [
    {
     "name": "Строгино",
@@ -4542,7 +4542,7 @@
    "https://avatars.mds.yandex.net/get-altay/16823151/2a000001987ef5597a7f307be23e56760d44/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 5225,
+  "ratingCount": 5229,
   "features": [
    "средний счёт: 2500–3500 ₽",
    "кофе с собой",
@@ -4767,11 +4767,11 @@
    "00:00-00:00",
    "00:00-00:00",
    "00:00-00:00",
-   "00:00-00:00",
-   "00:00-00:00",
+   "00:00-20:00",
+   "14:00-00:00",
    "00:00-00:00"
   ],
-  "hoursText": "ежедневно, круглосуточно",
+  "hoursText": "пн-ср круглосуточно; чт 12:00 AM–8:00 PM; пт 2:00 PM–12:00 AM; сб,вс круглосуточно",
   "metro": [
    {
     "name": "Маяковская",
@@ -4806,7 +4806,7 @@
    "https://avatars.mds.yandex.net/get-altay/15352901/2a00000195d7281d5790d3daf2090f13a732/%s"
   ],
   "rating": 5,
-  "ratingCount": 1484,
+  "ratingCount": 1486,
   "features": [
    "кофе с собой",
    "доставка продуктов",
@@ -5088,7 +5088,7 @@
    "https://avatars.mds.yandex.net/get-altay/15042938/2a0000019ad5c753d9a2c3de931936b7255d/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 1709,
+  "ratingCount": 1715,
   "features": [
    "средний счёт: 750–2500 ₽",
    "кофе с собой",
@@ -5151,11 +5151,11 @@
    "12:00-23:00",
    "12:00-23:00",
    "12:00-23:00",
-   "12:00-23:00",
-   "12:00-23:00",
+   "12:00-19:00",
+   "14:00-23:00",
    "12:00-23:00"
   ],
-  "hoursText": "ежедневно, 12:00 PM–11:00 PM",
+  "hoursText": "пн-ср 12:00 PM–11:00 PM; чт 12:00 PM–7:00 PM; пт 2:00 PM–11:00 PM; сб,вс 12:00 PM–11:00 PM",
   "metro": [
    {
     "name": "Лубянка",
@@ -5190,7 +5190,7 @@
    "https://avatars.mds.yandex.net/get-altay/19082209/2a0000019e2314ccac705163120b1c23c643/%s"
   ],
   "rating": 5,
-  "ratingCount": 1802,
+  "ratingCount": 1820,
   "features": [
    "средний счёт: 1500–1700 ₽",
    "кофе с собой",
@@ -5228,7 +5228,7 @@
    {
     "n": "+7 (991) 253-03-33",
     "v": "+79912530333",
-    "i": null
+    "i": "Кухня закрывается за 30 минут до окончания работы ресторана "
    }
   ],
   "booking": null,
@@ -5379,7 +5379,7 @@
    "https://avatars.mds.yandex.net/get-altay/2761244/2a000001736c12b564de307c04124e959bb1/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 3628,
+  "ratingCount": 3631,
   "features": [
    "доставка еды",
    "цены: средние",
@@ -5439,11 +5439,11 @@
    "12:00-00:00",
    "12:00-00:00",
    "12:00-00:00",
-   "12:00-00:00",
-   "12:00-16:00",
+   "12:00-18:00",
+   null,
    "12:00-00:00"
   ],
-  "hoursText": "пн-чт 12:00 PM–12:00 AM; пт 12:00 PM–4:00 PM; сб,вс 12:00 PM–12:00 AM",
+  "hoursText": "пн-ср 12:00 PM–12:00 AM; чт 12:00 PM–6:00 PM; сб,вс 12:00 PM–12:00 AM",
   "metro": [
    {
     "name": "Павелецкая",
@@ -5478,7 +5478,7 @@
    "https://avatars.mds.yandex.net/get-altay/3954938/2a000001763caef878e07704af1ca5d95179/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 2976,
+  "ratingCount": 2981,
   "features": [
    "средний счёт: 5000–10000 ₽",
    "доставка еды",
@@ -5609,7 +5609,7 @@
    "https://avatars.mds.yandex.net/get-altay/13220782/2a00000191b7cde1ab408de9336681b54bbe/%s"
   ],
   "rating": 5,
-  "ratingCount": 912,
+  "ratingCount": 920,
   "features": [
    "средний счёт: 1500–2500 ₽",
    "доставка еды",
@@ -5735,8 +5735,8 @@
    "https://avatars.mds.yandex.net/get-altay/21104762/2a000001a0730afcf73d4ee114b5d8eeeb31/%s",
    "https://avatars.mds.yandex.net/get-altay/20368588/2a000001a0672d9318dab4cfe1f225a8deb7/%s"
   ],
-  "rating": 4.8,
-  "ratingCount": 67,
+  "rating": 4.7,
+  "ratingCount": 70,
   "features": [
    "кофе с собой",
    "Можно с собакой",
@@ -5821,7 +5821,7 @@
    "https://avatars.mds.yandex.net/get-altay/15152716/2a000001978f6485683f92d4db1683f98824/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 6779,
+  "ratingCount": 6783,
   "features": [
    "средний счёт: 2000–3000 ₽",
    "доставка еды",
@@ -5938,7 +5938,7 @@
    "https://avatars.mds.yandex.net/get-altay/19521209/2a0000019dd2f2b20552e8cc4f1345e7700e/%s"
   ],
   "rating": 4.4,
-  "ratingCount": 134,
+  "ratingCount": 136,
   "features": [
    "кофе с собой",
    null,
@@ -6021,7 +6021,7 @@
    "https://avatars.mds.yandex.net/get-altay/17788144/2a0000019c47ff61025f62f1a5af591ec8cf/%s"
   ],
   "rating": 5,
-  "ratingCount": 822,
+  "ratingCount": 828,
   "features": [
    "цены: средние",
    "доставка еды",
@@ -6077,8 +6077,8 @@
   "logo": "https://avatars.mds.yandex.net/get-altay/19648454/2a0000019c49223cac1cff93374d3b60e2ac/%s",
   "phones": [
    {
-    "n": "+7 (934) 008-61-90",
-    "v": "+79340086190",
+    "n": "+7 (495) 363-04-11",
+    "v": "+74953630411",
     "i": null
    }
   ],
@@ -6105,11 +6105,11 @@
    "12:00-00:00",
    "12:00-00:00",
    "12:00-00:00",
-   "12:00-00:00",
-   "12:00-01:00",
+   null,
+   null,
    "12:00-01:00"
   ],
-  "hoursText": "пн-чт 12:00 PM–12:00 AM; пт,сб 12:00 PM–1:00 AM; вс 12:00 PM–12:00 AM",
+  "hoursText": "пн-ср 12:00 PM–12:00 AM; сб 12:00 PM–1:00 AM; вс 12:00 PM–12:00 AM",
   "metro": [
    {
     "name": "Спартак",
@@ -6144,7 +6144,7 @@
    "https://avatars.mds.yandex.net/get-altay/21166000/2a000001a0a4ddd8e6793b4dec628748ccc1/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 74,
+  "ratingCount": 77,
   "features": [
    "еда навынос",
    "Можно с собакой",
@@ -6215,11 +6215,11 @@
    "10:30-21:30",
    "10:30-21:30",
    "10:30-21:30",
-   "10:30-21:30",
-   "10:30-21:30",
+   "10:30-18:00",
+   null,
    "10:30-21:30"
   ],
-  "hoursText": "ежедневно, 10:30 AM–9:30 PM",
+  "hoursText": "пн-ср 10:30 AM–9:30 PM; чт 10:30 AM–6:00 PM; сб,вс 10:30 AM–9:30 PM",
   "metro": [
    {
     "name": "Косино",
@@ -6254,7 +6254,7 @@
    "https://avatars.mds.yandex.net/get-altay/16404250/2a0000019b17204ea941f834e30793f1ee4c/%s"
   ],
   "rating": 5,
-  "ratingCount": 421,
+  "ratingCount": 423,
   "features": [
    "средний счёт: 600–1500 ₽",
    "кофе с собой",
@@ -6373,7 +6373,7 @@
    "https://avatars.mds.yandex.net/get-altay/1485972/2a00000167d300af9c8b17d9e7668d54d2e2/%s"
   ],
   "rating": 4.3,
-  "ratingCount": 2631,
+  "ratingCount": 2630,
   "features": [
    "цены: средние",
    "средний счёт: 300–350 ₽",
@@ -6420,7 +6420,7 @@
    37.56644,
    55.689618
   ],
-  "status": "open",
+  "status": "permanent-closed",
   "categories": [
    "Кафе"
   ],
@@ -6468,7 +6468,7 @@
    "https://avatars.mds.yandex.net/get-altay/14586367/2a0000019eb79438016f6c102bff6c5e07eb/%s"
   ],
   "rating": 4.6,
-  "ratingCount": 72,
+  "ratingCount": 73,
   "features": [
    "доставка еды",
    "средний счёт: 300–300 ₽",
@@ -6561,7 +6561,7 @@
    "https://avatars.mds.yandex.net/get-altay/9704097/2a0000018b23f08bbf1525098a063930ace5/%s"
   ],
   "rating": 4.4,
-  "ratingCount": 7665,
+  "ratingCount": 7675,
   "features": [
    "доставка еды",
    "кофе с собой",
@@ -6669,7 +6669,7 @@
    "https://avatars.mds.yandex.net/get-altay/17863912/2a0000019c37f1f637d07c0019e88479f187/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 2644,
+  "ratingCount": 2649,
   "features": [
    "средний счёт: от 250 ₽",
    "кофе с собой",
@@ -6721,14 +6721,14 @@
   ],
   "hours": [
    "16:00-00:00",
+   "00:00-04:00",
+   "16:00-00:00",
+   "16:00-00:00",
+   "22:00-05:00",
    null,
-   "16:00-00:00",
-   "16:00-00:00",
-   "16:00-00:00",
-   "16:00-04:00",
-   "16:00-04:00"
+   null
   ],
-  "hoursText": "вт-чт 4:00 PM–12:00 AM; пт,сб 4:00 PM–4:00 AM; вс 4:00 PM–12:00 AM",
+  "hoursText": "вт,ср 4:00 PM–12:00 AM; чт 10:00 PM–5:00 AM; пн 12:00 AM–4:00 AM; вс 4:00 PM–12:00 AM",
   "metro": [
    {
     "name": "Лубянка",
@@ -6763,7 +6763,7 @@
    "https://avatars.mds.yandex.net/get-altay/20218502/2a0000019e8e44311e3b980518ce1552dd00/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 4589,
+  "ratingCount": 4585,
   "features": [
    "цена бокала пива: 500–500 ₽",
    "цены: высокие",
@@ -6833,14 +6833,14 @@
   ],
   "hours": [
    "12:00-00:00",
-   "12:00-00:00",
-   "12:00-00:00",
    null,
+   "12:00-00:00",
+   "12:00-00:00",
    null,
    null,
    "12:00-02:00"
   ],
-  "hoursText": "пн,вт 12:00 PM–12:00 AM; сб 12:00 PM–2:00 AM; вс 12:00 PM–12:00 AM",
+  "hoursText": "вт,ср 12:00 PM–12:00 AM; сб 12:00 PM–2:00 AM; вс 12:00 PM–12:00 AM",
   "metro": [
    {
     "name": "Трубная",
@@ -6875,7 +6875,7 @@
    "https://avatars.mds.yandex.net/get-altay/13294935/2a00000193db230e9e9df14486caca6b33c5/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 2319,
+  "ratingCount": 2323,
   "features": [
    "средний счёт: 2500–3000 ₽",
    "доставка еды",
@@ -6995,7 +6995,7 @@
    "https://avatars.mds.yandex.net/get-altay/4234174/2a0000017b2cda92a735f02007a7633cf77e/%s"
   ],
   "rating": 5,
-  "ratingCount": 2802,
+  "ratingCount": 2801,
   "features": [
    "цена бокала пива: 500–550 ₽",
    "цены: выше среднего",
@@ -7077,15 +7077,15 @@
    "ресторан"
   ],
   "hours": [
-   null,
-   null,
+   "19:00-00:00",
    null,
    null,
    "19:00-02:00",
    "19:00-06:00",
+   "20:00-06:00",
    "19:00-06:00"
   ],
-  "hoursText": "чт 7:00 PM–2:00 AM; пт,сб 7:00 PM–6:00 AM",
+  "hoursText": "ср 7:00 PM–2:00 AM; чт 7:00 PM–6:00 AM; пт 8:00 PM–6:00 AM; сб 7:00 PM–6:00 AM; вс 7:00 PM–12:00 AM",
   "metro": [
    {
     "name": "Менделеевская",
@@ -7120,7 +7120,7 @@
    "https://avatars.mds.yandex.net/get-altay/10878699/2a00000193f92ba17def6b78ab4f96fb0394/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 12055,
+  "ratingCount": 12097,
   "features": [
    "цена бокала пива: до 700 ₽",
    "еда навынос",
@@ -7347,7 +7347,7 @@
    "https://avatars.mds.yandex.net/get-altay/13474366/2a00000191d31fcc83f7d7244e54d8925307/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 3933,
+  "ratingCount": 3935,
   "features": [
    "средний счёт: 3000–3000 ₽",
    "кофе с собой",
@@ -7465,7 +7465,7 @@
    "https://avatars.mds.yandex.net/get-altay/927353/2a0000018810288705dcf7f1d063748b66ee/%s"
   ],
   "rating": 4.5,
-  "ratingCount": 2870,
+  "ratingCount": 2874,
   "features": [
    "Оплата картой",
    "фейс-контроль",
@@ -7566,7 +7566,7 @@
    "https://avatars.mds.yandex.net/get-altay/4663168/2a00000177948a36884c10c480d9b294404f/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 6494,
+  "ratingCount": 6497,
   "features": [
    "доставка еды",
    "цена бокала пива: 350–400 ₽",
@@ -7685,7 +7685,7 @@
    "https://avatars.mds.yandex.net/get-altay/14919466/2a000001973f54cb8d45a06dbb113f56175f/%s"
   ],
   "rating": 4.4,
-  "ratingCount": 804,
+  "ratingCount": 803,
   "features": [
    "Оплата картой",
    "дресс-код",
@@ -7786,7 +7786,7 @@
    "https://avatars.mds.yandex.net/get-altay/18769949/2a0000019c8b74b2d777005d1338abad43eb/%s"
   ],
   "rating": 5,
-  "ratingCount": 210,
+  "ratingCount": 213,
   "features": [
    "доставка еды",
    "кофе с собой",
@@ -8025,7 +8025,7 @@
    "https://avatars.mds.yandex.net/get-altay/14392184/2a000001971913008c9c7b57886f362c77d0/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 2396,
+  "ratingCount": 2404,
   "features": [
    "Оплата картой",
    "фейс-контроль",
@@ -8147,7 +8147,7 @@
    "https://avatars.mds.yandex.net/get-altay/7691421/2a00000188aa3db5680e7a21753875b13a28/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 2846,
+  "ratingCount": 2852,
   "features": [
    "средний счёт: 2500–3000 ₽",
    "доставка еды",
@@ -8228,11 +8228,11 @@
    "12:00-00:00",
    "12:00-00:00",
    "12:00-00:00",
-   "12:00-00:00",
-   "12:00-02:00",
+   "12:00-18:00",
+   "15:00-02:00",
    "12:00-02:00"
   ],
-  "hoursText": "пн-чт 12:00 PM–12:00 AM; пт,сб 12:00 PM–2:00 AM; вс 12:00 PM–12:00 AM",
+  "hoursText": "пн-ср 12:00 PM–12:00 AM; чт 12:00 PM–6:00 PM; пт 3:00 PM–2:00 AM; сб 12:00 PM–2:00 AM; вс 12:00 PM–12:00 AM",
   "metro": [
    {
     "name": "Арбатская",
@@ -8267,7 +8267,7 @@
    "https://avatars.mds.yandex.net/get-altay/14209766/2a00000193ba73c5a28acde6899d5d7fed38/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 4114,
+  "ratingCount": 4115,
   "features": [
    "средний счёт: 5500–5500 ₽",
    "доставка еды",
@@ -8358,7 +8358,7 @@
    "https://avatars.mds.yandex.net/get-altay/492546/2a0000015ed0519478f89eb4266318763068/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 8752,
+  "ratingCount": 8759,
   "features": [
    "средний счёт: 3000–10000 ₽",
    "доставка еды",
@@ -8510,7 +8510,7 @@
    "https://avatars.mds.yandex.net/get-altay/15285331/2a0000019605f9b42a0c0da7e8c26d407ebd/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 704,
+  "ratingCount": 708,
   "features": [
    "доставка еды",
    "кофе с собой",
@@ -8576,11 +8576,11 @@
    "10:00-00:00",
    "10:00-00:00",
    "10:00-00:00",
-   "10:00-00:00",
-   "10:00-01:00",
+   "10:00-17:00",
+   null,
    "10:00-01:00"
   ],
-  "hoursText": "пн-чт 10:00 AM–12:00 AM; пт,сб 10:00 AM–1:00 AM; вс 10:00 AM–12:00 AM",
+  "hoursText": "пн-ср 10:00 AM–12:00 AM; чт 10:00 AM–5:00 PM; сб 10:00 AM–1:00 AM; вс 10:00 AM–12:00 AM",
   "metro": [
    {
     "name": "Петровский парк",
@@ -8615,7 +8615,7 @@
    "https://avatars.mds.yandex.net/get-altay/1545421/2a0000016b8c6839707851ad2cc9a81957f3/%s"
   ],
   "rating": 4.7,
-  "ratingCount": 2642,
+  "ratingCount": 2645,
   "features": [
    "средний счёт: 1500–1500 ₽",
    "доставка еды",
@@ -8805,7 +8805,7 @@
    "https://avatars.mds.yandex.net/get-altay/17743308/2a0000019ec54fe64357196b10cddfcf22c3/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 2291,
+  "ratingCount": 2292,
   "features": [
    "средний счёт: 1500–5000 ₽",
    "доставка еды",
@@ -8896,7 +8896,7 @@
    "https://avatars.mds.yandex.net/get-altay/15416268/2a00000198d1846f7bbf061405590af70f33/%s"
   ],
   "rating": 4.9,
-  "ratingCount": 2263,
+  "ratingCount": 2264,
   "features": [
    "цена бокала пива: 200–400 ₽",
    "цены: средние",
@@ -8970,7 +8970,7 @@
    "https://avatars.mds.yandex.net/get-altay/18108291/2a0000019c2a67dbeb8ad22a47f124b22e6d/%s"
   ],
   "rating": 5,
-  "ratingCount": 669,
+  "ratingCount": 791,
   "features": [
    "доставка еды",
    "кофе с собой",
@@ -9065,7 +9065,7 @@
    "https://avatars.mds.yandex.net/get-altay/14185024/2a00000195f52d10c0d7764d1d1b3fe34361/%s"
   ],
   "rating": 5,
-  "ratingCount": 421,
+  "ratingCount": 425,
   "features": [
    "доставка еды",
    "кофе с собой",
@@ -9159,7 +9159,7 @@
    "https://avatars.mds.yandex.net/get-altay/14337779/2a000001964a8e78f736371058e42bd9fc8b/%s"
   ],
   "rating": 4.8,
-  "ratingCount": 2615,
+  "ratingCount": 2618,
   "features": [
    "цена бокала пива: 200–400 ₽",
    "цены: средние",
@@ -9246,7 +9246,7 @@
    "https://avatars.mds.yandex.net/get-altay/17673063/2a0000019f0f3f58921e15c3f3a10b7e50b2/%s"
   ],
   "rating": 4.5,
-  "ratingCount": 6318,
+  "ratingCount": 6315,
   "features": [
    "доставка еды",
    "кофе с собой",
