@@ -242,6 +242,17 @@
    "status": "skip",
    "places": [],
    "reason": "в подписи рилса нет названия места"
+  },
+  {
+   "update": 795335918,
+   "date": "2026-12-31",
+   "text": "Таксим",
+   "urls": [],
+   "status": "added",
+   "places": [
+    "taksim"
+   ],
+   "reason": ""
   }
  ]
 }

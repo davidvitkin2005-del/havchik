@@ -9305,5 +9305,102 @@
   ],
   "booking": null,
   "site": "https://vkusnoitochka.ru/"
+ },
+ "taksim": {
+  "id": "164939635718",
+  "seoname": "taksim",
+  "title": "Taksim",
+  "address": "Москва, ул. Большая Дмитровка, 5/6с5",
+  "coords": [
+   37.615194,
+   55.760436
+  ],
+  "status": "open",
+  "categories": [
+   "Ресторан",
+   "кафе",
+   "бар"
+  ],
+  "hours": [
+   "10:00-00:00",
+   "10:00-00:00",
+   "10:00-00:00",
+   "10:00-00:00",
+   "10:00-00:00",
+   "10:00-00:00",
+   "10:00-00:00"
+  ],
+  "hoursText": "ежедневно, 10:00 AM–12:00 AM",
+  "metro": [
+   {
+    "name": "Охотный Ряд",
+    "color": "#f23d30",
+    "distance": "262 м",
+    "meters": 262.894
+   },
+   {
+    "name": "Театральная",
+    "color": "#3aa63a",
+    "distance": "293 м",
+    "meters": 293.253
+   },
+   {
+    "name": "Кузнецкий Мост",
+    "color": "#8647b2",
+    "distance": "690 м",
+    "meters": 688.133
+   }
+  ],
+  "photoCount": 833,
+  "photos": [
+   "https://avatars.mds.yandex.net/get-altay/11492238/2a0000018e3c831efc1fd2a1b1d3431583d2/%s",
+   "https://avatars.mds.yandex.net/get-altay/10768168/2a0000019074d4d694ca60897eea1de8c851/%s",
+   "https://avatars.mds.yandex.net/get-altay/10328405/2a0000018ebd999333bf6b8bd42a5480e3c2/%s",
+   "https://avatars.mds.yandex.net/get-altay/16166099/2a0000019b852e8b0767509942d720b41f0f/%s",
+   "https://avatars.mds.yandex.net/get-altay/15018138/2a000001955cb12f036736bbecb16e72b8f0/%s",
+   "https://avatars.mds.yandex.net/get-altay/18396981/2a0000019934e1e5856fb7b5025154924278/%s",
+   "https://avatars.mds.yandex.net/get-altay/19546938/2a0000019d7852f648ddb2f082e48b06ff74/%s",
+   "https://avatars.mds.yandex.net/get-altay/19720204/2a0000019b1dfb172ec0fd3eb8ca78daab2e/%s",
+   "https://avatars.mds.yandex.net/get-altay/16123546/2a0000019a82d46919350f92ee90255a267c/%s",
+   "https://avatars.mds.yandex.net/get-altay/15487932/2a000001966c31fbef148344801300441253/%s"
+  ],
+  "rating": 5,
+  "ratingCount": 2859,
+  "features": [
+   "средний счёт: 1500–3000 ₽",
+   "доставка еды",
+   "кофе с собой",
+   "еда навынос",
+   "цены: высокие",
+   null,
+   "доставка еды: Delivery-club, Яндекс.Еда",
+   "доступность входа на инвалидной коляске: недоступно",
+   "Оплата картой",
+   "летняя веранда",
+   "специальное меню: детское, донер",
+   null,
+   null,
+   "кухня: турецкая, халяльная, восточно-европейская",
+   "Wi-Fi",
+   "детское меню",
+   "завтрак",
+   "бизнес-ланч"
+  ],
+  "social": [
+   "https://youtube.com/channel/UCx4U45j2NJMnK3js8zQJqkA",
+   "https://vk.ru/taksim_meat"
+  ],
+  "links": [],
+  "chain": "Taksim",
+  "logo": "https://avatars.mds.yandex.net/get-altay/4079915/2a000001797e0bee2b42cf7197ccab19922e/%s",
+  "phones": [
+   {
+    "n": "+7 (495) 255-70-10",
+    "v": "+74952557010",
+    "i": null
+   }
+  ],
+  "booking": null,
+  "site": "https://taksim.ru/dmitrovka"
  }
 }
